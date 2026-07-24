@@ -1,19 +1,19 @@
-# 🏡 Real Estate Platform
+#  Real Estate Platform
 
 A full-stack Real Estate Management Platform built using the MERN stack. The platform allows buyers to browse properties, sellers to manage property listings, and administrators to oversee users, properties, and seller requests through dedicated dashboards.
 
 ---
 
-## 🚀 Features
+##  Features
 
-### 👤 Authentication
+###  Authentication
 - User Registration & Login
 - JWT Authentication
 - Email Verification
 - Forgot Password & Reset Password
 - Role-based Access Control (Buyer, Seller, Admin)
 
-### 🏠 Buyer Features
+###  Buyer Features
 - Browse all properties
 - View property details
 - Wishlist management
@@ -21,7 +21,7 @@ A full-stack Real Estate Management Platform built using the MERN stack. The pla
 - User profile management
 - Chat with sellers
 
-### 🏢 Seller Features
+###  Seller Features
 - Seller Dashboard
 - Add new properties
 - Edit existing properties
@@ -88,7 +88,7 @@ Real-Estate-Platform/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Clone the repository
 
